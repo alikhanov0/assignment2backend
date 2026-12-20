@@ -1,3 +1,6 @@
 node_modules
 bmi-calculator.zip
 bmi-calculator-1.zip
+.DS_Store
+*.zip
+zinc*
